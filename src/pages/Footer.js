@@ -11,7 +11,7 @@ const Footer = ({ footerData }) => {
         <div className="col left">
 
           <div className="footerLogoWrapper">
-            <span className="footerLogoText" style={{ fontSize: "10rem" }}>
+            <span className="footerLogoText" style={{ fontSize: "6rem" }}>
               SUGAR <span className="footerLogoAmp"></span> MEDIA
             </span>
           </div>

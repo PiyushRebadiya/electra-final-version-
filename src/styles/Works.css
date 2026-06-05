@@ -24,12 +24,13 @@
     --orange: #f16920;
     --white: #ffffff;
     --bg: #15110f;
-    --display-font: 'Monument Extended', 'Space Grotesk', system-ui, sans-serif;
+    --display-font: var(--font-primary, Arial, Helvetica, sans-serif);
+    --body-font: var(--font-secondary, 'DM Sans', Arial, Helvetica, sans-serif);
 }
 
 html,
 body {
-    font-family: var(--display-font);
+    font-family: var(--body-font);
     background: var(--bg);
     color: var(--white);
     overflow-x: hidden;

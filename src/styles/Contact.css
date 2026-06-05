@@ -699,9 +699,9 @@
   color: #ffffff;
   margin: 0;
   text-align: left;
-  font-family: Humane !important;
-  letter-spacing: 3px !important;
-  font-weight: 400 !important;
+  font-family: var(--font-primary, Arial, Helvetica, sans-serif) !important;
+  letter-spacing: 0 !important;
+  font-weight: 800 !important;
 }
 
 .contactBlock .contactRight .teamContactAccordion .contactSection .contactSectionContent {
