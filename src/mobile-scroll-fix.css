@@ -1,0 +1,251 @@
+@media (max-width: 991px), (pointer: coarse) {
+  html,
+  body,
+  #root {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100%;
+    height: auto !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: auto;
+    overscroll-behavior-y: auto;
+    touch-action: pan-y;
+  }
+
+  html.stopScroll,
+  html.stopScroll body,
+  html.overflow,
+  body.overflow,
+  html.fadeOut,
+  body.fadeOut {
+    height: auto !important;
+    min-height: 100% !important;
+    overflow-y: auto !important;
+    opacity: 1 !important;
+  }
+
+  body {
+    position: relative !important;
+    top: auto !important;
+  }
+
+  .content,
+  #pageContainer,
+  .blocks,
+  .about-page,
+  .directors-page,
+  .page-wrap,
+  main {
+    height: auto !important;
+    min-height: 100dvh;
+    overflow: visible !important;
+  }
+
+  .withSiteNav {
+    padding-top: max(var(--siteNavSpace, 110px), 96px);
+  }
+
+  section {
+    max-width: 100%;
+  }
+
+  img,
+  video,
+  canvas,
+  svg {
+    max-width: 100%;
+  }
+
+  [data-scroll],
+  [data-scroll-inview] {
+    will-change: auto;
+  }
+
+  html.native-mobile-scroll,
+  html.native-mobile-scroll body {
+    overflow-y: auto !important;
+    height: auto !important;
+    overscroll-behavior-y: auto !important;
+    scroll-behavior: auto !important;
+  }
+
+  html.native-mobile-scroll [data-scroll],
+  html.native-mobile-scroll [data-scroll-inview],
+  html.native-mobile-scroll [data-anim-blur],
+  html.native-mobile-scroll [data-anim-blur-words],
+  html.native-mobile-scroll [data-words],
+  html.native-mobile-scroll [data-letters],
+  html.native-mobile-scroll [data-blur],
+  html.native-mobile-scroll [data-line] {
+    opacity: 1 !important;
+    filter: none !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+    will-change: auto !important;
+  }
+
+  html.native-mobile-scroll .word,
+  html.native-mobile-scroll .letter,
+  html.native-mobile-scroll .line,
+  html.native-mobile-scroll .innerLine,
+  html.native-mobile-scroll .innerText,
+  html.native-mobile-scroll .innerImage {
+    filter: none !important;
+    transition: none !important;
+    animation: none !important;
+    will-change: auto !important;
+  }
+
+  html.native-mobile-scroll .mainCursor,
+  html.native-mobile-scroll .sparkCursor,
+  html.native-mobile-scroll .customVideoCursor,
+  html.native-mobile-scroll .noise {
+    display: none !important;
+  }
+
+  html.native-mobile-scroll .videoWrapper,
+  html.native-mobile-scroll .imageWrapper,
+  html.native-mobile-scroll .innerImage {
+    backface-visibility: visible !important;
+  }
+}
+
+@media (max-width: 580px) {
+  .about-page .teamOverviewBlock .sticky,
+  .about-page .teamOverviewBlock .cols,
+  .about-page .teamOverviewBlock .col,
+  .about-page .teamOverviewBlock .teamHeaderSlider,
+  .about-page .teamOverviewBlock .personalSlider,
+  .about-page .teamOverviewBlock .memberSlider,
+  .about-page .teamOverviewBlock .teamMainSlider {
+    display: none !important;
+  }
+
+  .about-page .teamOverviewBlock .mobileItems {
+    display: block !important;
+  }
+
+  .about-page .teamOverviewBlock .mobileItem {
+    display: block;
+    margin-bottom: 18vw;
+  }
+
+  .about-page .teamOverviewBlock .mobileItem:last-child {
+    margin-bottom: 0;
+  }
+
+  .about-page .teamOverviewBlock .mobileItem [aria-hidden="true"] {
+    visibility: visible;
+  }
+
+  .about-page .teamOverviewBlock .memberName,
+  .about-page .teamOverviewBlock .memberTitle,
+  .about-page .teamOverviewBlock .memberDescription,
+  .about-page .teamOverviewBlock .personalItems {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .directorsOverviewBlock .director {
+    transform: none !important;
+  }
+
+  .directorsOverviewBlock .director .bigTitle {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .directorsOverviewBlock .director .lastName {
+    display: inline !important;
+  }
+
+  .about-page .ctaButton {
+    display: block !important;
+  }
+
+  .category__gallery {
+    top: 2rem !important;
+    padding-bottom: 7rem;
+  }
+
+  .category__top {
+    top: 0 !important;
+    padding-bottom: 4rem;
+  }
+
+  .top__text {
+    margin-top: 0 !important;
+  }
+
+  .about-page .imageTextGridBlock .aboutBottomWrapper,
+  .about-page .imageTextGridBlock .aboutImage {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .about-page .imageTextGridBlock .aboutImage {
+    opacity: 1 !important;
+    visibility: visible !important;
+    margin-top: 8vw;
+  }
+
+  .about-page .imageTextGridBlock .aboutImage .imageWrapper,
+  .about-page .imageTextGridBlock .aboutImage .innerImage,
+  .about-page .imageTextGridBlock .aboutImage picture {
+    display: block !important;
+    width: 100% !important;
+    min-height: 82vw;
+    opacity: 1 !important;
+    visibility: visible !important;
+    background: transparent !important;
+  }
+
+  .about-page .imageTextGridBlock .aboutImage .innerImage {
+    height: auto !important;
+    padding-bottom: 0 !important;
+  }
+
+  .about-page .imageTextGridBlock .aboutImage img {
+    display: block !important;
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 82vw;
+    object-fit: cover;
+    object-position: center;
+    opacity: 1 !important;
+    filter: none !important;
+    mix-blend-mode: normal !important;
+  }
+
+  .about-page .imageTextGridBlock .aboutImage .imageOverlay,
+  .about-page .imageTextGridBlock .aboutImage .blur {
+    display: none !important;
+  }
+
+  html.native-mobile-scroll .contactBlock .contactLeft .contactLeftImage,
+  html.native-mobile-scroll .contactBlock .contactRight .teamContactAccordion .contactSection {
+    opacity: 0.38 !important;
+    filter: blur(7vw) !important;
+    transition: opacity 0.7s ease-in-out, filter 0.7s cubic-bezier(0.65, 0, 0.35, 1) !important;
+  }
+
+  html.native-mobile-scroll .contactBlock.inview .contactLeft .contactLeftImage,
+  html.native-mobile-scroll .contactBlock.inview .contactRight .teamContactAccordion .contactSection {
+    opacity: 1 !important;
+    filter: blur(0) !important;
+  }
+
+  html.native-mobile-scroll .contactBlock.inview .contactLeft .contactLeftImage {
+    transition-delay: 0.18s !important;
+  }
+
+  html.native-mobile-scroll .contactBlock.inview .contactRight .teamContactAccordion .contactSection {
+    transition-delay: 0.08s !important;
+  }
+}
