@@ -273,14 +273,6 @@ const About = () => {
                   <div className="impactTextWrapper">
                     <div className="impactText normalTitleSans" data-anim-blur-words="" data-words="">
                       {renderTextParagraphs(aboutPage.mission_description)}
-
-                      {/* <p>At Spark &amp; Riot, we push <strong>creative boundaries, champion bold
-                        storytelling</strong>, and <strong>empower directors</strong> to build
-                        meaningful, lasting careers.&nbsp;</p> */}
-                      <p>&nbsp;</p>
-                      {/* <p>Blending top-tier American production with a global perspective, we foster
-                        talent, maintain <strong>high creative standards,</strong> and give back to the
-                        community, shaping the industry for the better, one production at a time.</p> */}
                     </div>
                   </div>
                   <div className="impactVideo fullWidth">

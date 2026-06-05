@@ -99,15 +99,13 @@ const Navbar = () => {
         <div className="siteNavInner">
           <div className="siteNavDesktop">
             <div className="siteNavLeft">
-              <Link to="/" className={linkClass('/')}>Home</Link>
-              <a href="/about" className={linkClass('/about')}>About</a>
-            </div>
-            <div>
-              <a href="/" className="siteNavBrand" aria-label="SUGAR MEDIA home">
+              <Link to="/" className="siteNavBrand" aria-label="SUGAR MEDIA home">
                 SUGAR MEDIA
-              </a>
+              </Link>
             </div>
             <div className="siteNavRight">
+              <Link to="/" className={linkClass('/')}>Home</Link>
+              <a href="/about" className={linkClass('/about')}>About</a>
               <a href="/our-works" className={linkClass('/works')}>Works</a>
               <a href="/contact" className={linkClass('/contact')}>Contact</a>
             </div>

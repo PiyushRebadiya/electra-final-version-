@@ -5223,3 +5223,145 @@ section [data-words]:not(.absoluteText) .word {
   letter-spacing: 3px !important;
   font-weight: 400 !important;
 }
+
+/* Handwritten-change pass: readable section typography and mobile fit */
+.about-page .impactSubTitle.subTitle,
+.about-page .teamOverviewHeader .titleText.subTitle,
+.about-page .imageTextGridBlock .aboutSubtitle.subTitle {
+  font-family: var(--display-font) !important;
+  font-size: clamp(24px, 3vw, 54px) !important;
+  font-weight: 800 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.05 !important;
+  text-transform: uppercase;
+}
+
+.about-page .impactTaglineWrapper {
+  margin-bottom: clamp(28px, 4vw, 70px);
+}
+
+.about-page .impactText.normalTitleSans,
+.about-page .aboutTextBottom,
+.about-page .memberDescription,
+.about-page .card-content p {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  letter-spacing: 0;
+}
+
+.about-page .impactText.normalTitleSans {
+  font-size: clamp(22px, 2.35vw, 38px);
+  line-height: 1.25;
+}
+
+.about-page .aboutTextBottom {
+  font-size: clamp(16px, 1.25vw, 21px);
+  line-height: 1.7;
+}
+
+.about-page .imageTextGridBlock .aboutTextWrapper .aboutTopWrapper .aboutTextTop {
+  font-size: clamp(30px, 4vw, 72px);
+  line-height: 1.08;
+  letter-spacing: 0;
+}
+
+.about-page .imageTextGridBlock .aboutTextWrapper .aboutTopWrapper .aboutTextTop:after {
+  display: none;
+}
+
+.about-page .card-content h3 {
+  font-family: var(--display-font);
+  font-size: clamp(18px, 1.5vw, 26px);
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+.about-page .card-content p {
+  font-size: clamp(13px, 1vw, 16px);
+  line-height: 1.55;
+}
+
+.about-page .teamOverviewHeader {
+  align-items: center;
+}
+
+.about-page .teamOverviewHeader .line {
+  margin-left: 28px;
+}
+
+.about-page .teamHeaderSlider .memberName,
+.about-page .teamHeaderSlider .memberTitle {
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+@media (max-width: 991px) {
+  .about-page .content.withSiteNav,
+  .page-wrap.withSiteNav {
+    padding-top: var(--siteNavSpace, 92px);
+  }
+
+  .about-page .impactContentWrapper.centered,
+  .about-page .imageTextGridBlock .aboutBottomWrapper,
+  .about-page .teamOverviewContainer .cols {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .about-page .impactTextWrapper,
+  .about-page .impactVideo,
+  .about-page .aboutTextBottomWrapper,
+  .about-page .aboutImage,
+  .about-page .teamOverviewContainer .col {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .about-page .impactText.normalTitleSans {
+    font-size: clamp(20px, 5.2vw, 32px);
+  }
+
+  .about-page .aboutTextBottom {
+    font-size: 16px;
+  }
+
+  .about-page .imageTextGridBlock .aboutTextWrapper .aboutTopWrapper {
+    padding: 0;
+  }
+
+  .about-page .imageTextGridBlock .aboutTextWrapper .aboutTopWrapper .aboutSubtitle,
+  .about-page .imageTextGridBlock .aboutTextWrapper .aboutTopWrapper .aboutTextTop {
+    padding-left: 0 !important;
+  }
+
+  .about-page .cards-container {
+    width: 100%;
+  }
+
+  .about-page .card {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 580px) {
+  .about-page .impactSubTitle.subTitle,
+  .about-page .teamOverviewHeader .titleText.subTitle,
+  .about-page .imageTextGridBlock .aboutSubtitle.subTitle {
+    font-size: 30px !important;
+  }
+
+  .about-page .impactBlock,
+  .about-page .imageTextGridBlock,
+  .about-page .teamOverviewBlock {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .about-page .impactVideo.fullWidth {
+    margin-top: 8px;
+  }
+
+  .about-page .card-content {
+    padding: 18px;
+  }
+}

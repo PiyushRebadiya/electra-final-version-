@@ -189,6 +189,7 @@ nav a:hover {
 }
 
 #logo {
+  display: none;
   font-family: Humane !important;
   letter-spacing: 3px !important;
   font-weight: 400 !important;
