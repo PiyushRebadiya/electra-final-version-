@@ -217,6 +217,16 @@ const Works = () => {
     };
   }, []);
 
+  const isMobileView = () =>
+    window.matchMedia?.('(max-width: 991px), (pointer: coarse)').matches;
+
+  const handleMobileCardClick = (e, src) => {
+    if (!isMobileView()) return;
+
+    e.preventDefault();
+    openOverlay(src);
+  };
+
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -284,6 +294,7 @@ const Works = () => {
                 key={index}
                 ref={el => videoRefs.current[index] = el}
                 className={`grid__item__wrapper ${work.type === 'youtube' ? 'youtube' : 'reel'}`}
+                onClick={(e) => handleMobileCardClick(e, work.video)}
                 onMouseEnter={() => handleMouseEnter(index)}
                 onMouseLeave={() => handleMouseLeave(index)}
                 onDoubleClick={(e) => {
