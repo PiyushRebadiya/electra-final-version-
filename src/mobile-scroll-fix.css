@@ -248,4 +248,47 @@
   html.native-mobile-scroll .contactBlock.inview .contactRight .teamContactAccordion .contactSection {
     transition-delay: 0.08s !important;
   }
+
+  html.native-mobile-scroll .about-page .impactBlock .impactVideo .videoWrapper {
+    position: relative;
+    overflow: hidden;
+  }
+
+  html.native-mobile-scroll .about-page .impactBlock .impactVideo .videoWrapper::after,
+  html.native-mobile-scroll .about-page .impactBlock .impactVideo .imageOverlay {
+    display: block !important;
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #080e17;
+    opacity: 0.5;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  html.native-mobile-scroll .about-page .impactBlock .impactVideo .imageOverlay {
+    opacity: 0.3;
+  }
+
+  html.native-mobile-scroll .about-page .impactBlock .impactVideo .blur {
+    display: block !important;
+    opacity: 1 !important;
+    background: rgba(8, 14, 23, 0.58) !important;
+    mix-blend-mode: color-dodge !important;
+    transition: transform 0.7s cubic-bezier(0.65, 0, 0.35, 1) !important;
+    z-index: 2;
+  }
+
+  html.native-mobile-scroll .about-page .impactBlock .impactVideo .blur.top {
+    transform: scaleY(0) !important;
+  }
+
+  html.native-mobile-scroll .about-page .impactBlock .impactVideo .blur.bottom {
+    transform: scaleY(2) !important;
+  }
+
+  html.native-mobile-scroll .about-page .impactBlock.inview .impactVideo .blur.top,
+  html.native-mobile-scroll .about-page .impactBlock.inview .impactVideo .blur.bottom {
+    transform: scaleY(0) !important;
+  }
 }
