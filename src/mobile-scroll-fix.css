@@ -180,6 +180,140 @@
     margin-top: 0 !important;
   }
 
+  .category__container > .aboutHeaderBlock {
+    position: relative;
+    min-height: 0;
+    padding-top: 28vw !important;
+    padding-bottom: 18vw !important;
+    overflow: visible !important;
+    z-index: 0;
+  }
+
+  .category__container > .aboutHeaderBlock .videoWrapper.sparkMask {
+    display: block !important;
+    height: 100%;
+    left: 0;
+    opacity: 1 !important;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    filter: none !important;
+    transition: opacity 0.6s ease-out !important;
+    visibility: visible !important;
+    z-index: 0 !important;
+  }
+
+  .category__container > .aboutHeaderBlock.inview .videoWrapper.sparkMask {
+    opacity: 1 !important;
+  }
+
+  .category__container > .aboutHeaderBlock .innerWrapper {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: flex-start;
+    min-height: 0;
+    padding: 0 !important;
+    position: relative;
+    z-index: 1;
+  }
+
+  .category__container > .aboutHeaderBlock .aboutTitleWrapper {
+    position: relative;
+    width: 100%;
+  }
+
+  .category__container > .aboutHeaderBlock .aboutTitleWrapper.left {
+    align-items: flex-end;
+    display: flex !important;
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .category__container > .aboutHeaderBlock .aboutTitleWrapper.right {
+    align-items: flex-start;
+    display: flex !important;
+    justify-content: flex-end;
+    text-align: right;
+  }
+
+  .category__container > .aboutHeaderBlock .aboutTitleLeft.bigTitle {
+    font-size: 12.72vw !important;
+    line-height: 0.95;
+    letter-spacing: 0.12em;
+    margin: 0;
+  }
+
+  .category__container > .aboutHeaderBlock .aboutTitleRight.bigTitle {
+    font-size: 12.72vw !important;
+    line-height: 0.95;
+    letter-spacing: 0.12em;
+    margin: 0;
+    max-width: 100%;
+    white-space: nowrap;
+  }
+
+  .category__container > .aboutHeaderBlock .aboutTitleWrapper.left .aboutLine {
+    background-color: #E8601A;
+    flex: 1 1 auto;
+    height: 1px;
+    margin: 0 0 2.54vw 1.27vw;
+    min-width: 0;
+    transform: scaleX(1) !important;
+  }
+
+  .category__container > .aboutHeaderBlock .aboutTitleWrapper.right .aboutLine {
+    background-color: rgba(255, 255, 255, 0.5);
+    flex: 1 1 auto;
+    height: 1px;
+    margin: 2.54vw 1.27vw 0 0;
+    min-width: 0;
+    transform: scaleX(1) !important;
+  }
+
+  .category__container > .aboutHeaderBlock .videoWrapper.sparkMask .innerImage,
+  .category__container > .aboutHeaderBlock .videoWrapper.sparkMask picture {
+    display: block !important;
+    height: 114.5vw !important;
+    width: 84.49vw !important;
+  }
+
+  .category__container > .aboutHeaderBlock .videoWrapper.sparkMask .innerImage {
+    left: 50%;
+    opacity: 1 !important;
+    pointer-events: none;
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%) !important;
+    visibility: visible !important;
+    z-index: 0 !important;
+  }
+
+  .category__container > .aboutHeaderBlock .videoWrapper.sparkMask .innerImage::after {
+    content: "";
+    height: 100%;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    background: #1d1d1d;
+    opacity: 0.5;
+    pointer-events: none;
+  }
+
+  .category__container > .aboutHeaderBlock .videoWrapper.sparkMask img {
+    display: block !important;
+    height: 100% !important;
+    left: 0;
+    min-height: 0 !important;
+    object-fit: cover;
+    object-position: center;
+    opacity: 1 !important;
+    position: absolute !important;
+    top: 0;
+    width: 100% !important;
+    z-index: 0;
+  }
+
   .about-page .imageTextGridBlock .aboutBottomWrapper,
   .about-page .imageTextGridBlock .aboutImage {
     display: block !important;
